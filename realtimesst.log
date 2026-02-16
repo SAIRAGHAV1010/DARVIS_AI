@@ -1,0 +1,17 @@
+2026-02-16 16:35:11.550 - RealTimeSTT: realtimestt - INFO - Starting RealTimeSTT
+2026-02-16 16:35:11.566 - RealTimeSTT: realtimestt - INFO - Initializing audio recording (creating pyAudio input stream, sample rate: 16000 buffer size: 512
+2026-02-16 16:35:11.584 - RealTimeSTT: realtimestt - DEBUG - Porcupine wake word detection engine initialized successfully
+2026-02-16 16:35:11.584 - RealTimeSTT: realtimestt - INFO - Initializing WebRTC voice with Sensitivity 3
+2026-02-16 16:35:11.584 - RealTimeSTT: realtimestt - DEBUG - WebRTC VAD voice activity detection engine initialized successfully
+2026-02-16 16:35:26.958 - RealTimeSTT: realtimestt - DEBUG - Silero VAD voice activity detection engine initialized successfully
+2026-02-16 16:35:26.966 - RealTimeSTT: realtimestt - DEBUG - Starting realtime worker
+2026-02-16 16:35:26.966 - RealTimeSTT: realtimestt - DEBUG - Waiting for main transcription model to start
+2026-02-16 16:35:56.547 - RealTimeSTT: realtimestt - WARNING - Audio queue size exceeds latency limit. Current size: 103. Discarding old audio chunks.
+2026-02-16 16:41:42.421 - RealTimeSTT: realtimestt - INFO - Starting RealTimeSTT
+2026-02-16 16:41:42.441 - RealTimeSTT: realtimestt - INFO - Initializing audio recording (creating pyAudio input stream, sample rate: 16000 buffer size: 512
+2026-02-16 16:41:42.494 - RealTimeSTT: realtimestt - DEBUG - Porcupine wake word detection engine initialized successfully
+2026-02-16 16:41:42.495 - RealTimeSTT: realtimestt - INFO - Initializing WebRTC voice with Sensitivity 3
+2026-02-16 16:41:42.498 - RealTimeSTT: realtimestt - DEBUG - WebRTC VAD voice activity detection engine initialized successfully
+2026-02-16 16:41:44.087 - RealTimeSTT: realtimestt - DEBUG - Silero VAD voice activity detection engine initialized successfully
+2026-02-16 16:41:44.095 - RealTimeSTT: realtimestt - DEBUG - Starting realtime worker
+2026-02-16 16:41:44.096 - RealTimeSTT: realtimestt - DEBUG - Waiting for main transcription model to start
